@@ -1,6 +1,5 @@
 # GemServe - Offline AI Desktop Assistant
 
-![Status](https://img.shields.io/badge/status-Active%20Development-brightgreen)
 ![Python](https://img.shields.io/badge/Python-3.12+-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
