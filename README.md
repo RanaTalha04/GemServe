@@ -1,5 +1,7 @@
 # GemServe - Offline AI Desktop Assistant
 
+*Next-Gen AI Desktop Assistant, my final year project.*
+
 ![Python](https://img.shields.io/badge/Python-3.12+-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
@@ -531,3 +533,15 @@ python main.py
 **GemServe** - Your Personal AI Assistant. Offline. Private. Powerful.
 
 *Last Updated: May 2026*
+
+---
+
+## 👨‍💻 Author
+
+**Muhammad Talha**  
+Computer Science graduate, UET Lahore  
+
+📫 [Email](mailto:rm.talha2005@gmail.com)  
+🌐 [Portfolio](https://talhashahid.netlify.app)  
+💼 [LinkedIn](https://www.linkedin.com/in/muhammadtaalhaa/)  
+💻 [GitHub](https://github.com/RanaTalha04)
